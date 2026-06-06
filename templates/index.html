@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — AI Component Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+        <div class="brand-icon">⚡</div>
+        <div class="brand-text">
+            <span class="brand-name">CompAI</span>
+            <span class="brand-sub">Manager</span>
+        </div>
+    </div>
+
+    <nav class="sidebar-nav">
+        <a href="#" class="nav-item active" data-tab="search" onclick="switchTab('search',this)">
+            <span class="nav-icon">🔍</span>
+            <span>AI Search</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="browse" onclick="switchTab('browse',this)">
+            <span class="nav-icon">📦</span>
+            <span>Browse All</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="stats" onclick="switchTab('stats',this)">
+            <span class="nav-icon">📊</span>
+            <span>Analytics</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="about" onclick="switchTab('about',this)">
+            <span class="nav-icon">ℹ️</span>
+            <span>About</span>
+        </a>
+    </nav>
+
+    <div class="sidebar-footer">
+        <div class="user-info">
+            <div class="user-avatar">{{ username[0]|upper }}</div>
+            <div class="user-details">
+                <span class="user-name">{{ username }}</span>
+                <span class="user-role">Engineer</span>
+            </div>
+        </div>
+        <a href="/logout" class="logout-btn" title="Logout">⏻</a>
+    </div>
+</aside>
+
+<!-- Mobile top bar -->
+<div class="topbar">
+    <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+    <span class="topbar-title">⚡ CompAI Manager</span>
+    <a href="/logout" class="topbar-logout">⏻</a>
+</div>
+
+<!-- Main content -->
+<main class="main-content">
+
+    <!-- Header -->
+    <div class="page-header">
+        <div>
+            <h1 class="page-title" id="pageTitle">AI Component Search</h1>
+            <p class="page-sub" id="pageSub">Search and discover electronic components with AI-powered alternatives</p>
+        </div>
+        <div class="header-stats">
+            <div class="hstat">
+                <span class="hstat-val">{{ stats.total }}</span>
+                <span class="hstat-label">Total</span>
+            </div>
+            <div class="hstat">
+                <span class="hstat-val" style="color:#4ade80">{{ stats.active }}</span>
+                <span class="hstat-label">Active</span>
+            </div>
+            <div class="hstat">
+                <span class="hstat-val" style="color:#fb923c">{{ stats.nrnd }}</span>
+                <span class="hstat-label">NRND</span>
+            </div>
+            <div class="hstat">
+                <span class="hstat-val" style="color:#f87171">{{ stats.eol }}</span>
+                <span class="hstat-label">EOL</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SEARCH TAB ===== -->
+    <div class="tab-content active" id="tab-search">
+        <div class="search-section">
+            <div class="search-bar-wrap">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="componentInput" class="search-input"
+                       placeholder="Search component (e.g. LM7805, ESP32, NE555...)"
+                       onkeydown="if(event.key==='Enter') searchComponent()">
+                <button class="btn-search" onclick="searchComponent()">
+                    <span id="searchBtnText">Search</span>
+                </button>
+            </div>
+
+            <div class="quick-chips">
+                <span class="chip-label">Quick:</span>
+                <button class="qchip" onclick="quickSearch('LM7805')">LM7805</button>
+                <button class="qchip" onclick="quickSearch('ESP32')">ESP32</button>
+                <button class="qchip" onclick="quickSearch('NE555')">NE555</button>
+                <button class="qchip" onclick="quickSearch('IRF540')">IRF540</button>
+                <button class="qchip" onclick="quickSearch('L298N')">L298N</button>
+                <button class="qchip" onclick="quickSearch('MPU6050')">MPU6050</button>
+                <button class="qchip" onclick="quickSearch('TDA2030')">TDA2030</button>
+                <button class="qchip" onclick="quickSearch('ULN2803')">ULN2803</button>
+            </div>
+
+            <div class="ai-badge-info">
+                <span class="ai-dot"></span>
+                Local AI inference enabled — any component name will return inferred specs and alternatives
+            </div>
+        </div>
+
+        <div id="searchResult"></div>
+    </div>
+
+    <!-- ===== BROWSE TAB ===== -->
+    <div class="tab-content" id="tab-browse">
+        <div class="browse-controls">
+            <div class="filter-group">
+                <label>Lifecycle</label>
+                <select id="filterLifecycle" onchange="loadBrowse()">
+                    <option value="all">All</option>
+                    <option value="active">Active</option>
+                    <option value="nrnd">NRND</option>
+                    <option value="eol">EOL</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Function</label>
+                <select id="filterFunction" onchange="loadBrowse()">
+                    <option value="all">All Functions</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Sort By</label>
+                <select id="sortBy" onchange="loadBrowse()">
+                    <option value="NAME">Name</option>
+                    <option value="FUNCTION">Function</option>
+                    <option value="VOLTAGE">Voltage</option>
+                    <option value="LIFECYCLE">Lifecycle</option>
+                </select>
+            </div>
+            <div class="filter-group search-filter">
+                <label>Filter</label>
+                <input type="text" id="browseSearch" placeholder="Filter results..." oninput="filterTable()">
+            </div>
+        </div>
+
+        <div class="table-meta">
+            <span id="tableCount">Loading...</span>
+            <button class="btn-export" onclick="exportCSV()">⬇ Export CSV</button>
+        </div>
+
+        <div class="table-wrap">
+            <table class="comp-table" id="compTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>Voltage</th>
+                        <th>Function</th>
+                        <th>Package</th>
+                        <th>Lifecycle</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="compTableBody">
+                    <tr><td colspan="7" class="loading-row">Loading components...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- ===== STATS TAB ===== -->
+    <div class="tab-content" id="tab-stats">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon" style="background:rgba(37,99,235,0.15);color:#60a5fa">📦</div>
+                <div class="stat-info">
+                    <span class="stat-num">{{ stats.total }}</span>
+                    <span class="stat-desc">Total Components</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background:rgba(34,197,94,0.15);color:#4ade80">✅</div>
+                <div class="stat-info">
+                    <span class="stat-num">{{ stats.active }}</span>
+                    <span class="stat-desc">Active Components</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background:rgba(251,146,60,0.15);color:#fb923c">⚠️</div>
+                <div class="stat-info">
+                    <span class="stat-num">{{ stats.nrnd }}</span>
+                    <span class="stat-desc">NRND Components</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background:rgba(248,113,113,0.15);color:#f87171">🚫</div>
+                <div class="stat-info">
+                    <span class="stat-num">{{ stats.eol }}</span>
+                    <span class="stat-desc">End of Life</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background:rgba(167,139,250,0.15);color:#a78bfa">🔧</div>
+                <div class="stat-info">
+                    <span class="stat-num">{{ stats.functions }}</span>
+                    <span class="stat-desc">Unique Functions</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="charts-row">
+            <div class="chart-card">
+                <h3>Lifecycle Distribution</h3>
+                <div id="lifecycleChart" class="bar-chart"></div>
+            </div>
+            <div class="chart-card">
+                <h3>Top Component Functions</h3>
+                <div id="functionChart" class="bar-chart"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== ABOUT TAB ===== -->
+    <div class="tab-content" id="tab-about">
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="about-icon">🤖</div>
+                <h3>AI-Powered Search</h3>
+                <p>Intelligent component matching with compatibility scoring. Find exact parts or discover alternatives ranked by function, voltage, and package compatibility.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">📊</div>
+                <h3>Lifecycle Tracking</h3>
+                <p>Every component is tagged with its lifecycle status — Active, NRND (Not Recommended for New Designs), or EOL (End of Life) — so you always know what to use.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">⚡</div>
+                <h3>Compatibility Scoring</h3>
+                <p>Alternatives are scored 0–100% based on function match (50pts), voltage match (30pts), and package match (20pts) for precise recommendations.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">📦</div>
+                <h3>Component Database</h3>
+                <p>Covers {{ stats.total }}+ components across ICs, transistors, MOSFETs, sensors, displays, microcontrollers, wireless modules, and more.</p>
+            </div>
+        </div>
+
+        <div class="legend-card">
+            <h3>Lifecycle Legend</h3>
+            <div class="legend-items">
+                <div class="legend-item">
+                    <span class="badge active">Active</span>
+                    <span>Currently in production. Safe to use in new designs.</span>
+                </div>
+                <div class="legend-item">
+                    <span class="badge nrnd">NRND</span>
+                    <span>Not Recommended for New Designs. Still available but consider alternatives.</span>
+                </div>
+                <div class="legend-item">
+                    <span class="badge eol">EOL</span>
+                    <span>End of Life. Discontinued — find a replacement immediately.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</main>
+
+<!-- Component Detail Modal -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+    <div class="modal" onclick="event.stopPropagation()">
+        <div class="modal-header">
+            <h2 id="modalTitle">Component Details</h2>
+            <button class="modal-close" onclick="closeModal()">✕</button>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

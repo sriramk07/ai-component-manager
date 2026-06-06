@@ -1,0 +1,491 @@
+NAME,VOLTAGE,FUNCTION,PACKAGE,LIFECYCLE
+LM7805,5V,Voltage Regulator,TO-220,Active
+LM7806,6V,Voltage Regulator,TO-220,Active
+LM7808,8V,Voltage Regulator,TO-220,Active
+LM7809,9V,Voltage Regulator,TO-220,Active
+LM7812,12V,Voltage Regulator,TO-220,Active
+LM7815,15V,Voltage Regulator,TO-220,Active
+LM7824,24V,Voltage Regulator,TO-220,Active
+LM7905,5V,Negative Voltage Regulator,TO-220,Active
+LM7912,12V,Negative Voltage Regulator,TO-220,Active
+LM7915,15V,Negative Voltage Regulator,TO-220,Active
+LM317,1.25-37V,Adjustable Voltage Regulator,TO-220,Active
+LM337,1.25-37V,Adjustable Negative Regulator,TO-220,Active
+AMS1117-3.3,3.3V,LDO Voltage Regulator,SOT-223,Active
+AMS1117-5.0,5V,LDO Voltage Regulator,SOT-223,Active
+LM1117-3.3,3.3V,LDO Voltage Regulator,SOT-223,Active
+LM1117-5.0,5V,LDO Voltage Regulator,SOT-223,Active
+LM2596,40V,Buck Converter,TO-263,Active
+LM2576,40V,Buck Converter,TO-220,Active
+LM2577,40V,Boost Converter,TO-220,Active
+XL4015,36V,Buck Converter,TO-220,Active
+XL6009,40V,Boost Converter,SOP-8,Active
+LT1083,7.5V,LDO Regulator,TO-220,Active
+MCP1700,5V,LDO Regulator,SOT-23,Active
+LP2950,5V,LDO Regulator,TO-92,Active
+LP2951,30V,LDO Regulator,DIP-8,Active
+TPS7333,3.3V,LDO Regulator,SO-8,NRND
+REG1117,5V,LDO Regulator,SOT-223,Active
+TP4056,5V,Li-Ion Battery Charger,SOP-8,Active
+MAX1555,5V,Battery Charger,SOT-23,Active
+MCP73831,5V,Li-Ion Charger,SOT-23,Active
+BQ24075,5V,Battery Charger,WCSP,Active
+7809,9V,Voltage Regulator,TO-220,NRND
+7815,15V,Voltage Regulator,TO-220,Active
+NE555,5-15V,Timer IC,DIP-8,Active
+NE556,5-15V,Dual Timer IC,DIP-14,Active
+ICM7555,2-15V,CMOS Timer,DIP-8,Active
+ICM7556,2-15V,Dual CMOS Timer,DIP-14,Active
+LM555,5-15V,Timer IC,DIP-8,Active
+LMC555,3-15V,CMOS Timer,DIP-8,Active
+LM358,5-32V,Dual Op-Amp,DIP-8,Active
+LM741,10-36V,Op-Amp,DIP-8,NRND
+IC741,12V,Operational Amplifier,DIP-8,EOL
+LM324,3-32V,Quad Op-Amp,DIP-14,Active
+LM386,5-12V,Audio Amplifier,DIP-8,Active
+LM393,2-36V,Dual Comparator,DIP-8,Active
+LM339,2-36V,Quad Comparator,DIP-14,Active
+LM311,5-28V,Comparator,DIP-8,Active
+TL071,15V,Single Op-Amp,DIP-8,Active
+TL072,15V,Dual Audio Op-Amp,DIP-8,Active
+TL074,15V,Quad Op-Amp,DIP-14,Active
+TL081,15V,Single Op-Amp,DIP-8,Active
+TL082,15V,Dual Op-Amp,DIP-8,Active
+TL084,15V,Quad Op-Amp,DIP-14,Active
+LF351,15V,JFET Op-Amp,DIP-8,Active
+LF353,15V,Dual JFET Op-Amp,DIP-8,Active
+LF356,15V,JFET Op-Amp,DIP-8,Active
+NE5532,15V,Dual Audio Op-Amp,DIP-8,Active
+OP07,15V,Precision Op-Amp,DIP-8,Active
+OP27,15V,Low Noise Op-Amp,DIP-8,Active
+OP37,15V,Low Noise Op-Amp,DIP-8,Active
+CA3140,15V,MOSFET Op-Amp,DIP-8,NRND
+MCP6002,5V,Dual Op-Amp,DIP-8,Active
+MCP6004,5V,Quad Op-Amp,DIP-14,Active
+AD8051,5V,Op-Amp,SOT-23,Active
+TL494,12-40V,PWM Controller,DIP-16,Active
+SG3525,8-35V,PWM Controller,DIP-16,Active
+SG3524,8-35V,PWM Controller,DIP-16,Active
+UC3843,8-25V,PWM Controller,DIP-8,Active
+UC3845,8-25V,PWM Controller,DIP-8,Active
+IR2110,15V,Gate Driver,DIP-14,Active
+IR2104,15V,Half Bridge Driver,DIP-8,Active
+ATmega328P,5V,Microcontroller,DIP-28,Active
+ATmega2560,5V,Microcontroller,TQFP-100,Active
+ATmega32,5V,Microcontroller,DIP-40,NRND
+ATmega16,5V,Microcontroller,DIP-40,NRND
+ATmega8,5V,Microcontroller,DIP-28,NRND
+ATtiny85,5V,Microcontroller,DIP-8,Active
+ATtiny45,5V,Microcontroller,DIP-8,Active
+ATtiny13,5V,Microcontroller,DIP-8,Active
+PIC16F877A,5V,Microcontroller,DIP-40,NRND
+PIC16F628A,5V,Microcontroller,DIP-18,Active
+PIC16F84A,5V,Microcontroller,DIP-18,EOL
+PIC16F676,5V,Microcontroller,DIP-14,Active
+PIC18F4550,5V,Microcontroller,DIP-40,Active
+PIC18F452,5V,Microcontroller,DIP-40,NRND
+8051,5V,Microcontroller,DIP-40,EOL
+AT89S52,5V,Microcontroller,DIP-40,EOL
+ESP8266,3.3V,WiFi Module,SMD,Active
+ESP32,3.3V,WiFi Bluetooth Module,SMD,Active
+ESP32-S2,3.3V,WiFi Microcontroller,SMD,Active
+ESP32-S3,3.3V,WiFi BT Microcontroller,SMD,Active
+ESP32-C3,3.3V,WiFi RISC-V MCU,SMD,Active
+NodeMCU,5V,Development Board,PCB,Active
+Arduino Uno,5V,Development Board,PCB,Active
+Arduino Nano,5V,Development Board,PCB,Active
+Arduino Mega,5V,Development Board,PCB,Active
+Arduino Mini,5V,Development Board,PCB,Active
+Arduino Leonardo,5V,Development Board,PCB,Active
+Arduino Pro Mini,5V,Development Board,PCB,Active
+Raspberry Pi Pico,5V,Microcontroller Board,PCB,Active
+Raspberry Pi Pico W,5V,WiFi MCU Board,PCB,Active
+STM32F103C8T6,3.3V,ARM Microcontroller,SMD,Active
+STM32F401CCU6,3.3V,ARM Microcontroller,SMD,Active
+STM32F407VGT6,3.3V,ARM Microcontroller,LQFP,Active
+STM32F030,3.3V,ARM Microcontroller,SMD,Active
+STM32L053,3.3V,Low Power ARM MCU,SMD,Active
+RP2040,3.3V,Dual Core Microcontroller,QFN,Active
+SAMD21G18,3.3V,ARM Microcontroller,TQFP,Active
+BC547,45V,NPN Transistor,TO-92,Active
+BC548,30V,NPN Transistor,TO-92,Active
+BC549,30V,NPN Transistor,TO-92,Active
+BC550,45V,NPN Transistor,TO-92,Active
+BC557,45V,PNP Transistor,TO-92,Active
+BC558,30V,PNP Transistor,TO-92,Active
+BC559,30V,PNP Transistor,TO-92,Active
+BC560,45V,PNP Transistor,TO-92,Active
+2N2222,40V,NPN Transistor,TO-92,Active
+2N2907,40V,PNP Transistor,TO-92,Active
+2N3904,40V,NPN Transistor,TO-92,Active
+2N3906,40V,PNP Transistor,TO-92,Active
+2N4401,40V,NPN Transistor,TO-92,Active
+2N4403,40V,PNP Transistor,TO-92,Active
+TIP31,100V,NPN Transistor,TO-220,Active
+TIP32,100V,PNP Transistor,TO-220,Active
+TIP41,100V,NPN Transistor,TO-220,Active
+TIP42,100V,PNP Transistor,TO-220,Active
+TIP122,100V,NPN Darlington Transistor,TO-220,Active
+TIP127,100V,PNP Darlington Transistor,TO-220,Active
+TIP120,60V,NPN Darlington Transistor,TO-220,Active
+BD135,45V,NPN Transistor,TO-126,Active
+BD136,45V,PNP Transistor,TO-126,Active
+BD139,80V,NPN Transistor,TO-126,Active
+BD140,80V,PNP Transistor,TO-126,Active
+BD237,100V,NPN Transistor,TO-126,Active
+BD238,100V,PNP Transistor,TO-126,Active
+MJE3055T,60V,NPN Power Transistor,TO-220,Active
+MJE2955T,60V,PNP Power Transistor,TO-220,Active
+2N3055,60V,NPN Power Transistor,TO-3,Active
+MJ2955,70V,PNP Power Transistor,TO-3,Active
+2SC5200,230V,NPN Power Transistor,TO-264,Active
+2SA1943,230V,PNP Power Transistor,TO-264,Active
+IRF540,100V,N Channel MOSFET,TO-220,Active
+IRF640,200V,N Channel MOSFET,TO-220,Active
+IRF740,400V,N Channel MOSFET,TO-220,Active
+IRF840,500V,N Channel MOSFET,TO-220,Active
+IRFZ44N,55V,N Channel MOSFET,TO-220,Active
+IRLZ44N,55V,Logic Level N-MOSFET,TO-220,Active
+IRF3205,55V,N Channel MOSFET,TO-220,Active
+IRF9540,100V,P Channel MOSFET,TO-220,Active
+IRF9640,200V,P Channel MOSFET,TO-220,Active
+BS170,60V,N Channel MOSFET,TO-92,Active
+BS250,45V,P Channel MOSFET,TO-92,Active
+2N7000,60V,N Channel MOSFET,TO-92,Active
+AO3400,30V,N Channel MOSFET,SOT-23,Active
+AO3401,30V,P Channel MOSFET,SOT-23,Active
+BUZ11,50V,N Channel MOSFET,TO-220,EOL
+FDP33N25,250V,N Channel MOSFET,TO-220,Active
+STP55NF06,60V,N Channel MOSFET,TO-220,Active
+L293D,36V,Motor Driver,DIP-16,Active
+L298N,46V,Motor Driver,Module,Active
+L9110S,12V,Motor Driver,SOP-16,Active
+DRV8833,10.8V,Motor Driver,HTSSOP,Active
+TB6612FNG,15V,Motor Driver,SMD,Active
+MX1508,10V,Motor Driver,DIP-16,Active
+A4988,35V,Stepper Motor Driver,SMD,Active
+DRV8825,45V,Stepper Motor Driver,SMD,Active
+DRV8824,45V,Stepper Motor Driver,SMD,Active
+TMC2208,30V,Stepper Motor Driver,SMD,Active
+TMC2209,30V,Stepper Motor Driver,SMD,Active
+ULN2003,50V,Relay Array Driver,DIP-16,Active
+ULN2803,50V,Octal Darlington Driver,DIP-18,Active
+ULN2004,50V,Relay Array Driver,DIP-16,Active
+MAX232,5V,RS232 Converter,DIP-16,Active
+MAX233,5V,RS232 Converter,DIP-20,Active
+MAX485,5V,RS485 Converter,DIP-8,Active
+MAX487,5V,RS485 Converter,DIP-8,Active
+SP3232,3.3V,RS232 Converter,SO-16,Active
+74HC595,5V,8-bit Shift Register,DIP-16,Active
+74HC165,5V,8-bit Shift Register,DIP-16,Active
+74HC245,5V,Octal Bus Transceiver,DIP-20,Active
+74HC373,5V,Octal Latch,DIP-20,Active
+74HC374,5V,Octal Flip-Flop,DIP-20,Active
+74HC00,5V,Quad NAND Gate,DIP-14,Active
+74HC04,5V,Hex Inverter,DIP-14,Active
+74HC08,5V,Quad AND Gate,DIP-14,Active
+74HC32,5V,Quad OR Gate,DIP-14,Active
+74HC86,5V,Quad XOR Gate,DIP-14,Active
+74HC14,5V,Hex Schmitt Trigger,DIP-14,Active
+74HC74,5V,Dual D Flip-Flop,DIP-14,Active
+74HC138,5V,3-to-8 Decoder,DIP-16,Active
+74HC148,5V,8-to-3 Priority Encoder,DIP-16,Active
+74HC154,5V,4-to-16 Decoder,DIP-24,Active
+74HC157,5V,Quad Multiplexer,DIP-16,Active
+74HC4051,5V,8-Channel Multiplexer,DIP-16,Active
+74HC4052,5V,Dual 4-Channel Mux,DIP-16,Active
+74LS00,5V,Quad NAND Gate,DIP-14,NRND
+74LS04,5V,Hex Inverter,DIP-14,NRND
+74LS08,5V,Quad AND Gate,DIP-14,NRND
+74LS32,5V,Quad OR Gate,DIP-14,NRND
+74LS86,5V,Quad XOR Gate,DIP-14,NRND
+74LS138,5V,3-to-8 Decoder,DIP-16,NRND
+74LS148,5V,Priority Encoder,DIP-16,NRND
+74LS74,5V,Dual D Flip-Flop,DIP-14,NRND
+74LS90,5V,Decade Counter,DIP-14,NRND
+CD4017,3-15V,Decade Counter,DIP-16,Active
+CD4026,3-15V,Decade Counter Driver,DIP-16,NRND
+CD4060,3-15V,14-Stage Oscillator Counter,DIP-16,Active
+CD4013,3-15V,Dual D Flip-Flop,DIP-14,Active
+CD4016,3-15V,Quad Bilateral Switch,DIP-14,Active
+CD4051,3-15V,8-Channel Multiplexer,DIP-16,Active
+CD4066,3-15V,Quad Bilateral Switch,DIP-14,Active
+CD4511,3-15V,BCD to 7-Segment Decoder,DIP-16,Active
+CD4027,3-15V,Dual JK Flip-Flop,DIP-16,Active
+CD4040,3-15V,12-Stage Ripple Counter,DIP-16,Active
+CD4094,3-15V,8-Stage Shift Register,DIP-16,Active
+CD4543,3-15V,BCD to 7-Segment Latch,DIP-16,Active
+1N4001,50V,Rectifier Diode,DO-41,Active
+1N4002,100V,Rectifier Diode,DO-41,Active
+1N4003,200V,Rectifier Diode,DO-41,Active
+1N4004,400V,Rectifier Diode,DO-41,Active
+1N4005,600V,Rectifier Diode,DO-41,Active
+1N4006,800V,Rectifier Diode,DO-41,Active
+1N4007,1000V,Rectifier Diode,DO-41,Active
+1N4148,100V,Switching Diode,DO-35,Active
+1N4150,50V,Switching Diode,DO-35,Active
+1N5819,40V,Schottky Diode,DO-41,Active
+1N5817,20V,Schottky Diode,DO-41,Active
+1N5818,30V,Schottky Diode,DO-41,Active
+FR107,1000V,Fast Recovery Diode,DO-41,Active
+FR207,1000V,Fast Recovery Diode,DO-41,Active
+UF4007,1000V,Ultrafast Diode,DO-41,Active
+HER108,1000V,High Efficiency Diode,DO-41,Active
+Schottky SS14,40V,Schottky Diode,SMA,Active
+Schottky SS24,40V,Schottky Diode,SMB,Active
+Schottky SR360,60V,Schottky Diode,DO-27,Active
+Zener 3.3V,3.3V,Zener Diode,DO-35,Active
+Zener 3.6V,3.6V,Zener Diode,DO-35,Active
+Zener 4.7V,4.7V,Zener Diode,DO-35,Active
+Zener 5.1V,5.1V,Zener Diode,DO-35,Active
+Zener 5.6V,5.6V,Zener Diode,DO-35,Active
+Zener 6.2V,6.2V,Zener Diode,DO-35,Active
+Zener 6.8V,6.8V,Zener Diode,DO-35,Active
+Zener 7.5V,7.5V,Zener Diode,DO-35,Active
+Zener 9.1V,9.1V,Zener Diode,DO-35,Active
+Zener 10V,10V,Zener Diode,DO-35,Active
+Zener 12V,12V,Zener Diode,DO-35,Active
+Zener 15V,15V,Zener Diode,DO-35,Active
+Zener 24V,24V,Zener Diode,DO-41,Active
+Bridge Rectifier KBPC5010,1000V,Bridge Rectifier,Metal,Active
+Bridge Rectifier W10M,1000V,Bridge Rectifier,DIP,Active
+Bridge Rectifier B40C5000,40V,Bridge Rectifier,Metal,Active
+MB6S,800V,Bridge Rectifier,SMD,Active
+GBU8J,600V,Bridge Rectifier,DIP,Active
+LED Red 3mm,2V,LED,3mm,Active
+LED Green 3mm,2V,LED,3mm,Active
+LED Yellow 3mm,2V,LED,3mm,Active
+LED Red 5mm,2V,LED,5mm,Active
+LED Green 5mm,2V,LED,5mm,Active
+LED Blue 5mm,3V,LED,5mm,Active
+LED White 5mm,3V,LED,5mm,Active
+LED Yellow 5mm,2V,LED,5mm,Active
+RGB LED Common Cathode,5V,RGB LED,4-Pin,Active
+RGB LED Common Anode,5V,RGB LED,4-Pin,Active
+WS2812B,5V,Addressable RGB LED,SMD,Active
+APA102,5V,Addressable RGB LED,SMD,Active
+SK6812,5V,Addressable RGB LED,SMD,Active
+Laser Diode 5mW,5V,Laser Module,Module,NRND
+IR LED,1.5V,Infrared LED,5mm,Active
+IR Receiver TSOP1738,5V,IR Receiver,Module,Active
+Photodiode BPW34,5V,Light Sensor,2-Pin,Active
+Phototransistor L14F1,5V,Photo Transistor,TO-18,Active
+7 Segment Common Cathode,5V,Single Digit Display,DIP,Active
+7 Segment Common Anode,5V,Single Digit Display,DIP,Active
+7 Segment 4 Digit,5V,4-Digit Display,PCB,Active
+16x2 LCD,5V,LCD Display,PCB,Active
+20x4 LCD,5V,LCD Display,PCB,Active
+OLED SSD1306 0.96,3.3V,OLED Display,I2C,Active
+OLED SSD1306 1.3,3.3V,OLED Display,I2C,Active
+OLED SH1106,3.3V,OLED Display,I2C,Active
+TFT ILI9341 2.4,3.3V,TFT Display,SPI,Active
+TFT ST7735,3.3V,TFT Display,SPI,Active
+TFT ILI9488,3.3V,TFT Display,SPI,Active
+E-Paper 2.9,3.3V,E-Paper Display,SPI,Active
+E-Paper 4.2,3.3V,E-Paper Display,SPI,Active
+MAX7219,5V,LED Matrix Driver,DIP-24,Active
+TM1637,5V,4-Digit Display Driver,Module,Active
+HT16K33,5V,LED Matrix Driver,I2C,Active
+HC-SR04,5V,Ultrasonic Sensor,Module,Active
+HC-SR05,5V,Ultrasonic Sensor,Module,Active
+JSN-SR04T,5V,Waterproof Ultrasonic,Module,Active
+DHT11,5V,Temperature Humidity Sensor,Module,NRND
+DHT22,5V,Temperature Humidity Sensor,Module,Active
+AM2302,5V,Temperature Humidity Sensor,Module,Active
+SHT11,3.3V,Temperature Humidity Sensor,SMD,NRND
+SHT30,3.3V,Temperature Humidity Sensor,SMD,Active
+SHT31,3.3V,Temperature Humidity Sensor,SMD,Active
+SHT40,3.3V,Temperature Humidity Sensor,SMD,Active
+LM35,5V,Temperature Sensor,TO-92,Active
+LM36,5V,Temperature Sensor,TO-92,Active
+DS18B20,5V,Temperature Sensor,TO-92,Active
+DS18S20,5V,Temperature Sensor,TO-92,NRND
+TMP36,5V,Temperature Sensor,TO-92,Active
+TMP37,5V,Temperature Sensor,TO-92,Active
+MLX90614,5V,Infrared Temperature Sensor,TO-39,Active
+MAX6675,5V,Thermocouple Amplifier,SO-8,Active
+MAX31855,5V,Thermocouple Amplifier,SO-8,Active
+BMP280,3.3V,Pressure Temperature Sensor,I2C,Active
+BMP180,3.3V,Pressure Temperature Sensor,I2C,NRND
+BME280,3.3V,Pressure Humidity Temperature,I2C,Active
+BME680,3.3V,Air Quality Sensor,I2C,Active
+MS5611,3.3V,Barometric Pressure Sensor,SMD,Active
+MPU6050,3.3V,Gyroscope Accelerometer,I2C,Active
+MPU9250,3.3V,9-DOF IMU,I2C,Active
+MPU6500,3.3V,Gyroscope Accelerometer,QFN,Active
+ADXL345,3.3V,3-Axis Accelerometer,I2C,Active
+ADXL335,3.3V,3-Axis Accelerometer,LFCSP,Active
+ICM-20600,3.3V,6-Axis IMU,SMD,Active
+LSM303,3.3V,Accelerometer Magnetometer,LGA,Active
+HMC5883L,3.3V,Magnetometer,LCC,NRND
+QMC5883L,3.3V,Magnetometer,LCC,Active
+LIS3DH,3.3V,3-Axis Accelerometer,LGA,Active
+BH1750,3.3V,Light Intensity Sensor,I2C,Active
+TSL2561,3.3V,Light Sensor,I2C,NRND
+VEML7700,3.3V,Ambient Light Sensor,I2C,Active
+APDS9960,3.3V,Gesture Color Proximity,I2C,Active
+TCS34725,3.3V,Color Sensor,I2C,Active
+LDR GL5516,5V,Light Dependent Resistor,2-Pin,Active
+LDR GL5528,5V,Light Dependent Resistor,2-Pin,Active
+INA219,3.3V,Current Voltage Sensor,I2C,Active
+INA226,3.3V,Power Monitor,I2C,Active
+INA3221,3.3V,Triple Channel Monitor,I2C,Active
+ACS712-5A,5V,Current Sensor 5A,Module,Active
+ACS712-20A,5V,Current Sensor 20A,Module,Active
+ACS712-30A,5V,Current Sensor 30A,Module,Active
+ACS723,5V,Current Sensor,SOT-23,Active
+MQ2,5V,Smoke Gas Sensor,Module,Active
+MQ3,5V,Alcohol Sensor,Module,Active
+MQ4,5V,Methane Sensor,Module,Active
+MQ5,5V,LPG Gas Sensor,Module,Active
+MQ6,5V,LPG Sensor,Module,Active
+MQ7,5V,Carbon Monoxide Sensor,Module,Active
+MQ8,5V,Hydrogen Sensor,Module,Active
+MQ9,5V,CO Flammable Gas Sensor,Module,Active
+MQ135,5V,Air Quality Sensor,Module,Active
+CCS811,3.3V,CO2 VOC Sensor,I2C,Active
+SGP30,3.3V,Air Quality Sensor,I2C,Active
+SDS011,5V,PM2.5 Dust Sensor,Module,Active
+GP2Y1010AU0F,5V,Dust Sensor,Module,Active
+PIR HC-SR501,5V,PIR Motion Sensor,Module,Active
+PIR AM312,3.3V,Mini PIR Sensor,Module,Active
+Flame Sensor,5V,Flame Detection,Module,Active
+Rain Sensor,5V,Rain Detection,Module,Active
+Soil Moisture,5V,Moisture Sensor,Module,Active
+Sound Sensor,5V,Sound Detection,Module,Active
+Microphone KY-038,5V,Sound Module,Module,Active
+INMP441,3.3V,MEMS Microphone,SMD,Active
+Touch TTP223,5V,Single Touch Sensor,Module,Active
+Touch TTP229,5V,16-Key Touch Sensor,Module,Active
+Hall Sensor A3144,5V,Hall Effect Sensor,TO-92,Active
+Hall Sensor SS49E,5V,Linear Hall Sensor,TO-92,Active
+Reed Switch,5V,Magnetic Reed Switch,2-Pin,Active
+Tilt Sensor,5V,Ball Tilt Sensor,Module,Active
+Vibration Sensor SW-420,5V,Vibration Module,Module,Active
+Piezo Sensor,5V,Vibration Sensor,2-Pin,Active
+RFID RC522,3.3V,RFID Reader,SPI,Active
+RFID PN532,3.3V,NFC RFID Module,I2C,Active
+RFID MFRC630,3.3V,NFC Reader,SPI,Active
+NRF24L01,3.3V,2.4GHz Transceiver,SMD,Active
+NRF24L01+,3.3V,2.4GHz Transceiver PA,SMD,Active
+NRF52840,3.3V,BLE Microcontroller,SMD,Active
+HC05,5V,Bluetooth Module Master,Module,Active
+HC06,5V,Bluetooth Module Slave,Module,NRND
+HM-10,3.3V,BLE 4.0 Module,Module,Active
+JDY-31,5V,Bluetooth 3.0 Module,Module,Active
+SIM800L,4V,GSM GPRS Module,SMD,Active
+SIM800C,4V,GSM GPRS Module,SMD,Active
+SIM900A,5V,GSM Module,Module,EOL
+SIM7600,3.8V,4G LTE Module,SMD,Active
+SIM7000,3.6V,NB-IoT LTE Module,SMD,Active
+A6 Mini,5V,GSM GPRS Module,SMD,Active
+LoRa SX1278,3.3V,LoRa 433MHz Module,SMD,Active
+LoRa SX1276,3.3V,LoRa Module,SMD,Active
+LoRa Ra-02,3.3V,LoRa Module,Module,Active
+GPS NEO-6M,5V,GPS Module,Module,Active
+GPS NEO-7M,5V,GPS Module,Module,Active
+GPS NEO-8M,5V,GPS Module,Module,Active
+GPS L80,3.3V,GPS Module,SMD,Active
+RTC DS1307,5V,Real Time Clock,DIP-8,NRND
+RTC DS3231,5V,High Accuracy RTC,Module,Active
+RTC PCF8563,3.3V,Real Time Clock,SO-8,Active
+RTC MCP7940N,5V,Real Time Clock,DIP-8,Active
+AT24C02,5V,2K EEPROM,DIP-8,Active
+AT24C04,5V,4K EEPROM,DIP-8,NRND
+AT24C08,5V,8K EEPROM,DIP-8,Active
+AT24C16,5V,16K EEPROM,DIP-8,Active
+AT24C32,5V,32K EEPROM,DIP-8,Active
+AT24C64,5V,64K EEPROM,DIP-8,Active
+AT24C256,5V,256K EEPROM,DIP-8,Active
+AT25256,5V,256K SPI EEPROM,SO-8,Active
+W25Q32,3.3V,32Mb Flash Memory,SO-8,Active
+W25Q64,3.3V,64Mb Flash Memory,SO-8,Active
+W25Q128,3.3V,128Mb Flash Memory,SO-8,Active
+ADC0804,5V,8-bit ADC Converter,DIP-20,EOL
+ADC0808,5V,8-Channel ADC,DIP-28,EOL
+MCP3008,5V,10-bit 8-Ch SPI ADC,DIP-16,Active
+MCP3204,5V,12-bit 4-Ch SPI ADC,DIP-14,Active
+ADS1115,3.3V,16-bit I2C ADC,MSOP,Active
+ADS1015,3.3V,12-bit I2C ADC,MSOP,Active
+DAC MCP4725,3.3V,12-bit I2C DAC,SOT-23,Active
+DAC MCP4921,5V,12-bit SPI DAC,DIP-8,Active
+DAC8552,5V,16-bit DAC,SO-16,Active
+PCF8574,5V,I2C IO Expander,DIP-16,Active
+MCP23017,5V,16-bit IO Expander,DIP-28,Active
+MCP23008,5V,8-bit IO Expander,DIP-18,Active
+CD74HC4067,5V,16-Channel Mux,DIP-24,Active
+Crystal 8MHz,5V,Crystal Oscillator,2-Pin,Active
+Crystal 11.0592MHz,5V,Crystal Oscillator,2-Pin,Active
+Crystal 12MHz,5V,Crystal Oscillator,2-Pin,Active
+Crystal 16MHz,5V,Crystal Oscillator,2-Pin,Active
+Crystal 20MHz,5V,Crystal Oscillator,2-Pin,Active
+Crystal 32.768kHz,3.3V,Watch Crystal,2-Pin,Active
+Buzzer Active 5V,5V,Buzzer,Module,Active
+Buzzer Passive 5V,5V,Buzzer,Module,Active
+Piezo Buzzer,5V,Sound Generator,2-Pin,Active
+Servo SG90,5V,9g Servo Motor,3-Pin,Active
+Servo MG90S,5V,Metal Gear Servo,3-Pin,Active
+Servo MG996R,5V,High Torque Servo,3-Pin,Active
+Stepper 28BYJ-48,5V,Stepper Motor,5-Pin,Active
+Stepper NEMA17,12V,Stepper Motor,4-Pin,Active
+DC Motor 5V,5V,DC Motor,2-Pin,Active
+DC Motor 12V,12V,DC Motor,2-Pin,Active
+DC Motor 9V,9V,DC Motor,2-Pin,Active
+Vibration Motor,3.3V,Vibration Motor,2-Pin,Active
+Solenoid 5V,5V,Solenoid,2-Pin,Active
+Solenoid 12V,12V,Solenoid,2-Pin,Active
+Cooling Fan 5V,5V,Cooling Fan,2-Pin,Active
+Cooling Fan 12V,12V,Cooling Fan,2-Pin,Active
+Relay 5V SPDT,5V,Relay,Module,Active
+Relay 12V SPDT,12V,Relay,Module,Active
+Solid State Relay,5V,Solid State Relay,Module,Active
+Optocoupler PC817,35V,Optocoupler,DIP-4,Active
+Optocoupler 4N25,30V,Optocoupler,DIP-6,Active
+Optocoupler 4N35,30V,Optocoupler,DIP-6,Active
+MOC3021,400V,Triac Driver Opto,DIP-6,Active
+MOC3041,400V,Zero Cross Triac Driver,DIP-6,Active
+BT136,600V,Triac,TO-220,Active
+BT139,600V,High Current Triac,TO-220,Active
+SCR TYN612,600V,SCR,TO-220,Active
+SCR C106,400V,SCR,TO-225,EOL
+DIAC DB3,32V,DIAC,DO-35,Active
+Varistor MOV-07D,275V,Metal Oxide Varistor,Disc,Active
+TVS P6KE,5-200V,TVS Diode,DO-15,Active
+GDT 2R350,350V,Gas Discharge Tube,2-Pin,Active
+PTC Thermistor,5V,PTC Thermistor,2-Pin,Active
+NTC Thermistor 10K,5V,NTC Thermistor,2-Pin,Active
+Power Inductor 10uH,5V,Inductor,SMD,Active
+Power Inductor 100uH,5V,Inductor,Axial,Active
+Ferrite Bead,5V,EMI Filter,SMD,Active
+Toroid Inductor,12V,Toroid Inductor,Toroid,Active
+SD Card Module,3.3V,SD Card Interface,SPI,Active
+SD Card Micro,3.3V,Micro SD Module,SPI,Active
+USB to TTL CH340G,5V,USB Serial Converter,SMD,Active
+USB to TTL CP2102,5V,USB Serial Converter,SMD,Active
+USB to TTL FT232RL,5V,USB Serial Converter,SMD,Active
+RS232 to TTL,5V,RS232 Converter Module,Module,Active
+Logic Level Converter,5V,Logic Level Shifter,Module,Active
+I2C Level Shifter,3.3V,I2C Level Converter,Module,Active
+MicroSD to SD Adapter,3.3V,Card Adapter,Module,Active
+HX711,5V,Load Cell Amplifier,SOP-16,Active
+Load Cell 1kg,5V,Weight Sensor,4-Pin,Active
+Load Cell 10kg,5V,Weight Sensor,4-Pin,Active
+Rotary Encoder KY-040,5V,Rotary Encoder,Module,Active
+Linear Encoder,5V,Linear Encoder,Module,Active
+Joystick KY-023,5V,Analog Joystick,Module,Active
+Keypad 4x4,5V,Matrix Keypad,Module,Active
+Keypad 4x3,5V,Matrix Keypad,Module,Active
+Push Button,5V,Tactile Switch,4-Pin,Active
+Slide Switch,5V,Slide Switch,3-Pin,Active
+Toggle Switch,5V,Toggle Switch,2-Pin,Active
+DIP Switch 8,5V,DIP Switch,DIP-8,Active
+Potentiometer 10K,5V,Rotary Potentiometer,3-Pin,Active
+Trimmer 10K,5V,Trimmer Potentiometer,3-Pin,Active
+Mini Speaker 8 Ohm,5V,Speaker,2-Pin,Active
+Electret Microphone,5V,Condenser Mic,2-Pin,Active
+Power Jack DC,12V,DC Power Connector,PCB,Active
+USB Type B,5V,USB Connector,PCB,Active
+USB Type C,5V,USB Connector,SMD,Active
+JST Connector 2Pin,5V,JST Connector,2-Pin,Active
+18650 Battery Holder,4.2V,Battery Holder,2-Pin,Active
+Battery 9V Clip,9V,Battery Connector,2-Pin,Active
